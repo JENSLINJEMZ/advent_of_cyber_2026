@@ -652,3 +652,4 @@ Source: [Day 23 complete walkthrough](https://arpitkumar28.github.io/Advent-of-C
 Advent-of-Cyber-2026+1
 
 
+Merry Christmas, Ya Filthy Animal: THM{A0C_2026_C0mpl3t3}
